@@ -34,9 +34,10 @@ KNIME adalah aplikasi desktop berbasis Java, sehingga tidak bisa dijalankan di C
 |---|---:|---:|
 | A. Tanpa balancing | 28,4% | 25,2% |
 | B. Equal Size Sampling | 26,5% | 26,3% |
-| C. SMOTE | 14,3% | 22,2% |
+| C. SMOTE (laporan Pekan 3) | 14,3% | – |
+| C. SMOTE (setelah perbaikan) | 30,3% | 22,2% |
 
-**Temuan penting:** hasil SMOTE di KNIME buruk karena **kesalahan workflow**. Data uji tidak ikut melewati *Category to Number*, padahal model dilatih dengan data yang sudah di-encode. Saat model PMML dari KNIME dijalankan di Colab dengan data teks (seperti di workflow), hasilnya sama dengan KNIME (Recall 16,5%, Precision 12,6%, Kappa 0,011, praktis acak). Perbaikannya: tambahkan node *Category to Number (Apply)* sebelum *Decision Tree Predictor (#11)*.
+**Temuan penting:** hasil SMOTE di KNIME buruk karena **kesalahan workflow**. Data uji tidak ikut melewati *Category to Number*, padahal model dilatih dengan data yang sudah di-encode. Saat model PMML dari KNIME dijalankan di Colab dengan data teks (seperti di workflow), hasilnya sama dengan KNIME (Recall 16,5%, Precision 12,6%, Kappa 0,011, praktis acak). Perbaikannya: tambahkan node *Category to Number (Apply)* sebelum *Decision Tree Predictor (#11)*, dengan opsi *Append columns* dimatikan. Setelah diperbaiki, SMOTE di KNIME naik dari F1 14,3% menjadi 30,3% (Kappa 0,014 → 0,196) dan menjadi skenario terbaik di KNIME.
 
 ## Perbandingan Singkat
 
