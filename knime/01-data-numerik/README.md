@@ -2,7 +2,6 @@
 
 **Workflow:** `Data_Numerik.knwf`
 **Dataset:** `GlobalLandTemperaturesByCity.csv` (interval), `Salary_Data.csv` (rasio)
-**Video:** _(tambahkan link)_
 
 Workflow ini terdiri dari dua cabang, satu untuk tiap skala data.
 

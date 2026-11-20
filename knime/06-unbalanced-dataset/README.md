@@ -2,7 +2,6 @@
 
 **Workflow:** `Unbalance_Dataset.knwf`
 **Dataset:** `bank-full.csv`: 45.211 baris, kelas `no` 88,30% dan `yes` 11,70%
-**Video:** _(tambahkan link)_
 
 Workflow ini membandingkan tiga skenario dengan model Decision Tree: tanpa balancing, undersampling (Equal Size Sampling), dan oversampling sintetis (SMOTE).
 

@@ -1,6 +1,6 @@
 # Eksplorasi Tools Data Mining: KNIME, Orange, Google Colab, dan n8n
 
-Repositori ini berisi hasil magang saya: workflow, dataset, laporan, dan video tutorial untuk eksplorasi tools data mining dan otomasi.
+Repositori ini berisi hasil magang saya: workflow, dataset, dan laporan untuk eksplorasi tools data mining dan otomasi. Video tutorial tidak disimpan di repositori ini, tetapi dibagikan terpisah melalui Google Drive.
 
 **Penulis:** Raditya Mulya Akbar (425 23 011), S1 Terapan Teknik Komputer dan Jaringan, Politeknik Negeri Ujung Pandang
 
@@ -13,8 +13,12 @@ Repositori ini berisi hasil magang saya: workflow, dataset, laporan, dan video t
 | 3 | Orange Data Mining: eksplorasi fitur dan perbandingan dengan KNIME | ✅ Selesai | [`orange/`](orange/) |
 | 4 | Orange + Python: balancing dengan imbalanced-learn | ✅ Selesai | [`orange/`](orange/) |
 | 5 | Kompatibilitas dengan Google Colab | ✅ Selesai (Orange & KNIME) | [`colab/`](colab/) |
-| 6 | n8n untuk automation | ⏳ Belum | [`n8n/`](n8n/) |
-| 7 | Soulbound Blockchain | ⏳ Belum | – |
+| 6 | n8n untuk automation | ⏸️ Ditunda | [`n8n/`](n8n/) |
+| 7 | Soulbound Blockchain | ⏸️ Ditunda | – |
+
+## Lanjutan
+
+Pengembangan berikutnya dilanjutkan di repositori [orange3-zest](https://github.com/Raditxt/orange3-zest).
 
 ## Struktur Repositori
 
@@ -33,7 +37,7 @@ Repositori ini berisi hasil magang saya: workflow, dataset, laporan, dan video t
 
 1. Clone repositori ini:
    ```bash
-   git clone https://github.com/<username>/<nama-repo>.git
+   git clone https://github.com/Raditxt/eksplorasi-knime-orange-n8n.git
    ```
 2. Unduh dataset sesuai petunjuk di [`datasets/README.md`](datasets/README.md), lalu simpan di folder `datasets/`.
 3. **KNIME:** buka KNIME → *File → Import KNIME Workflow…* → pilih file `.knwf`. Setelah itu arahkan ulang path dataset di node *CSV Reader* (detailnya ada di README tiap folder).
@@ -54,3 +58,4 @@ Repositori ini berisi hasil magang saya: workflow, dataset, laporan, dan video t
 | [`03_Laporan_Pekan3_KNIME_Unbalanced.pdf`](laporan/03_Laporan_Pekan3_KNIME_Unbalanced.pdf) | Penanganan unbalanced dataset dengan Equal Size Sampling dan SMOTE di KNIME |
 | [`04_Laporan_Orange_Data_Mining.pdf`](laporan/04_Laporan_Orange_Data_Mining.pdf) | Eksplorasi fitur Orange dan perbandingannya dengan KNIME |
 | [`05_Laporan_Orange_dengan_Python.pdf`](laporan/05_Laporan_Orange_dengan_Python.pdf) | Balancing di Orange melalui widget Python Script |
+| [`06_Laporan_Kompatibilitas_KNIME_Orange_Colab.pdf`](laporan/06_Laporan_Kompatibilitas_KNIME_Orange_Colab.pdf) | Kompatibilitas workflow KNIME dan Orange dengan Google Colab |

@@ -2,7 +2,6 @@
 
 **Workflow:** `Data_Teks.knwf`
 **Dataset:** `Tweets.csv` (kolom: `textID`, `text`, `selected_text`, `sentiment`)
-**Video:** _(tambahkan link)_
 **Ekstensi:** KNIME Textprocessing
 
 ## Alur

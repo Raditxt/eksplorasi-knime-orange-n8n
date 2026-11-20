@@ -2,7 +2,6 @@
 
 **Workflow:** `Data_Time_Series.knwf`
 **Dataset:** `DailyDelhiClimateTest.csv`
-**Video:** _(tambahkan link)_
 
 ## Alur
 

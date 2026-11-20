@@ -2,7 +2,6 @@
 
 **Workflow:** `Data_Image.knwf`
 **Dataset:** subset 15–20 gambar dari folder `seg_pred` (Intel Image Classification)
-**Video:** _(tambahkan link)_
 **Ekstensi:** KNIME Image Processing
 
 ## Alur

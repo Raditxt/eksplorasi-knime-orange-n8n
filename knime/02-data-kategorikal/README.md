@@ -2,7 +2,6 @@
 
 **Workflow:** `Data_Kategorikal.knwf`
 **Dataset:** `bank-full.csv` (pemisah `;`)
-**Video:** _(tambahkan link)_
 
 ## Cabang 1: Data Nominal
 
